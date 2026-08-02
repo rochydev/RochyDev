@@ -4,7 +4,7 @@
 
 <br><br>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-rogermalgratgonzalez.com-0D1117?style=for-the-badge&labelColor=BEF264&color=161B22)](https://rogermalgratgonzalez.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-rogermalgratgonzalez.com-0D1117?style=for-the-badge&labelColor=BEF264&color=161B22&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEQxMTE3IiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkuNSIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC40IiByeT0iOS41Ii8+PHBhdGggZD0iTTIuNSAxMmgxOU00LjQgNi4yaDE1LjJNNC40IDE3LjhoMTUuMiIvPjwvc3ZnPgo=)](https://rogermalgratgonzalez.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-rogermalgratgonzalez-0D1117?style=for-the-badge&logo=linkedin&logoColor=0D1117&labelColor=BEF264&color=161B22)](https://www.linkedin.com/in/rogermalgratgonzalez)
 
 </div>
@@ -98,11 +98,6 @@ languages: [Català, Español, English]
 <img src="./assets/divider.svg" width="100%" />
 
 <div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=RochyDev&show_icons=true&hide_border=true&hide_title=true&bg_color=0D1117&icon_color=BEF264&title_color=BEF264&text_color=8B949E&hide=issues" alt="GitHub statistics" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RochyDev&layout=compact&hide_border=true&hide_title=true&bg_color=0D1117&text_color=8B949E&title_color=BEF264&langs_count=6" alt="Most used languages" />
-
-<br><br>
 
 <sub><code>exit 0</code></sub>
 
