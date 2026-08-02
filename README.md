@@ -47,6 +47,7 @@ I work across both sides of a system: the application and the infrastructure it 
 <td valign="middle"><b>Frontend</b></td>
 <td>
 <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=BEF264" />
+<img src="https://img.shields.io/badge/Vue.js-161B22?style=flat-square&logo=vuedotjs&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Three.js-161B22?style=flat-square&logo=threedotjs&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Tailwind-161B22?style=flat-square&logo=tailwindcss&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=BEF264" />
