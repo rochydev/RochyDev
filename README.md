@@ -30,6 +30,7 @@ I work across both sides of a system: the application and the infrastructure it 
 <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=csharp&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/PowerShell-161B22?style=flat-square&logo=powershell&logoColor=BEF264" />
+<img src="https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=BEF264" />
 </td>
 </tr>
@@ -40,6 +41,7 @@ I work across both sides of a system: the application and the infrastructure it 
 <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/REST_APIs-161B22?style=flat-square&logo=openapiinitiative&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=BEF264" />
+<img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=BEF264" />
 </td>
 </tr>
@@ -56,7 +58,7 @@ I work across both sides of a system: the application and the infrastructure it 
 <tr>
 <td valign="middle"><b>Infrastructure</b></td>
 <td>
-<img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=BEF264" />
+<img src="https://img.shields.io/badge/Linux_Server-161B22?style=flat-square&logo=linux&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Windows_Server-161B22?style=flat-square&logo=windows&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Microsoft_365-161B22?style=flat-square&logo=microsoft&logoColor=BEF264" />
@@ -68,6 +70,7 @@ I work across both sides of a system: the application and the infrastructure it 
 <td valign="middle"><b>Practices</b></td>
 <td>
 <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=BEF264" />
+<img src="https://img.shields.io/badge/Scrum-161B22?style=flat-square&logo=scrumalliance&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Backup_&_DR-161B22?style=flat-square&logo=acronis&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Endpoint_Security-161B22?style=flat-square&logo=cloudflare&logoColor=BEF264" />
 <img src="https://img.shields.io/badge/Web_Security-161B22?style=flat-square&logo=owasp&logoColor=BEF264" />
