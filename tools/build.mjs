@@ -77,17 +77,14 @@ const GLOBO = '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 
 
 // ── Cabecera: la presentación de la home ────────────────────────────────────
 function cabecera(t) {
-  const W = 840, H = 360;
+  const W = 840, H = 264;
   const nombre = { size: 66, peso: 650, tracking: -0.035, color: t.text };
   const lugar = texto('Tarragona, Spain', { x: 78, y: 76.5, size: 18, color: t.muted });
-  const foto = { w: 232, h: 290 };
-  const fx = W - 44 - foto.w, fy = (H - foto.h) / 2;
   const marco = (r, extra) => `<rect ${extra} rx="${r}" fill="${t.glass}" fill-opacity="${t.glassO}" stroke="${t.edge}" stroke-opacity="${t.edgeO}"/>`;
 
   return svg(W, H, 'Roger Malgrat González, Software & AI Developer. Tarragona, Spain', `
 <defs>
 <clipPath id="c"><rect width="${W}" height="${H}" rx="28"/></clipPath>
-<clipPath id="f"><rect x="${fx}" y="${fy}" width="${foto.w}" height="${foto.h}" rx="24"/></clipPath>
 <radialGradient id="a" cx="12%" cy="0%" r="70%"><stop stop-color="${t.halo1[0]}" stop-opacity="${t.halo1[1]}"/><stop offset="1" stop-color="${t.halo1[0]}" stop-opacity="0"/></radialGradient>
 <radialGradient id="b" cx="92%" cy="18%" r="65%"><stop stop-color="${t.halo2[0]}" stop-opacity="${t.halo2[1]}"/><stop offset="1" stop-color="${t.halo2[0]}" stop-opacity="0"/></radialGradient>
 <pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="${t.punto[0]}" fill-opacity="${t.punto[1]}"/></pattern>
@@ -99,11 +96,8 @@ function cabecera(t) {
 ${marco(20, `x="40.5" y="50.5" width="${n(lugar.ancho + 56)}" height="40"`)}
 <g transform="translate(52 60.5) scale(.84)" fill="none" stroke="${t.muted}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="${PIN}"/><circle cx="12" cy="10" r="3"/></g>
 ${lugar.svg}
-${texto('Roger Malgrat', { ...nombre, x: 37, y: 172 }).svg}
-${texto('González', { ...nombre, x: 37, y: 240 }).svg}
-${texto('Software & AI Developer', { x: 40, y: 298, size: 28, peso: 500, tracking: -0.02, color: t.muted }).svg}
-${marco(32, `x="${fx - 8}" y="${fy - 8}" width="${foto.w + 16}" height="${foto.h + 16}"`)}
-<image href="${datos('roger-v2-480.webp')}" x="${fx}" y="${fy}" width="${foto.w}" height="${foto.h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#f)"/>`);
+${texto('Roger Malgrat González', { ...nombre, x: 37, y: 166 }).svg}
+${texto('Software & AI Developer', { x: 40, y: 216, size: 28, peso: 500, tracking: -0.02, color: t.muted }).svg}`);
 }
 
 // ── Botones: cápsula de 44px ────────────────────────────────────────────────
