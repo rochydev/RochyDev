@@ -1,108 +1,125 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-light.svg" alt="Roger Malgrat González, Software &amp; AI Developer. Tarragona, Spain" width="100%">
+</picture>
+</p>
 
-<img src="./assets/header.svg" alt="Roger Malgrat González — Software Developer & Systems Engineer" width="100%" />
+<a href="https://rogermalgratgonzalez.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-light.svg"><img src="./assets/portfolio-light.svg" alt="Portfolio: rogermalgratgonzalez.com" height="44"></picture></a>
+<a href="https://www.linkedin.com/in/rogermalgratgonzalez"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-light.svg"><img src="./assets/linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
 
-<br><br>
+## About
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-rogermalgratgonzalez.com-0D1117?style=for-the-badge&labelColor=BEF264&color=161B22&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEQxMTE3IiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkuNSIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC40IiByeT0iOS41Ii8+PHBhdGggZD0iTTIuNSAxMmgxOU00LjQgNi4yaDE1LjJNNC40IDE3LjhoMTUuMiIvPjwvc3ZnPgo=)](https://rogermalgratgonzalez.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-rogermalgratgonzalez-0D1117?style=for-the-badge&logo=linkedin&logoColor=0D1117&labelColor=BEF264&color=161B22)](https://www.linkedin.com/in/rogermalgratgonzalez)
+I design, build and deploy software and AI solutions at **JBC Soldering Tools**, taking each project from the first idea to production.
 
-</div>
+I work across both sides of a system: the application and the infrastructure it runs on. Backend development in PHP/Laravel and Python, interfaces in React, and the Linux and Windows environments underneath: networking, virtualization, identity, backup and security.
 
-<img src="./assets/divider.svg" width="100%" />
+What I care about most is that a system can be understood: clear architecture, real diagnostics, documentation that survives after I leave the room.
 
-<img src="https://img.shields.io/badge/01-ABOUT-0D1117?style=for-the-badge&labelColor=BEF264&color=161B22" alt="About" />
+## Experience
 
-Software developer and systems engineer based in Tarragona, Spain.
+<img src="./assets/logos/jbc.svg" alt="JBC Soldering Tools" width="112">
 
-I work across both sides of a system: the application and the infrastructure it runs on. Backend development in PHP/Laravel and Python, interfaces in React, and the Linux and Windows environments underneath — networking, virtualization, identity, backup and security. What I care about most is that a system can be understood: clear architecture, real diagnostics, documentation that survives after I leave the room.
+**Software & AI Developer | AI Solutions**<br>
+JBC Soldering Tools · Dec 2026 – present
 
-<img src="./assets/divider.svg" width="100%" />
+Internal applications and tools, AI solutions that automate and optimize business processes, and the servers and systems behind them.
 
-<img src="https://img.shields.io/badge/02-TECHNOLOGIES-0D1117?style=for-the-badge&labelColor=BEF264&color=161B22" alt="Technologies" />
+**Developer / IT Systems / Support Specialist**<br>
+JBC Soldering Tools · Oct 2026 – Dec 2026
 
-<table>
-<tr>
-<td valign="middle"><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=csharp&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/PowerShell-161B22?style=flat-square&logo=powershell&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=BEF264" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Backend</b></td>
-<td>
-<img src="https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/REST_APIs-161B22?style=flat-square&logo=openapiinitiative&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=BEF264" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Vue.js-161B22?style=flat-square&logo=vuedotjs&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Three.js-161B22?style=flat-square&logo=threedotjs&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Tailwind-161B22?style=flat-square&logo=tailwindcss&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=BEF264" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Infrastructure</b></td>
-<td>
-<img src="https://img.shields.io/badge/Linux_Server-161B22?style=flat-square&logo=linux&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Windows_Server-161B22?style=flat-square&logo=windows&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Microsoft_365-161B22?style=flat-square&logo=microsoft&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/FortiGate-161B22?style=flat-square&logo=fortinet&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Synology-161B22?style=flat-square&logo=synology&logoColor=BEF264" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Practices</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Scrum-161B22?style=flat-square&logo=scrumalliance&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Backup_&_DR-161B22?style=flat-square&logo=acronis&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Endpoint_Security-161B22?style=flat-square&logo=cloudflare&logoColor=BEF264" />
-<img src="https://img.shields.io/badge/Web_Security-161B22?style=flat-square&logo=owasp&logoColor=BEF264" />
-</td>
-</tr>
-</table>
+<br>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/logos/klosions.svg" alt="KLOSIONS TIC" width="112">
 
-<img src="https://img.shields.io/badge/03-BACKGROUND-0D1117?style=for-the-badge&labelColor=BEF264&color=161B22" alt="Background" />
+**IT Manager & Developer**<br>
+KLOSIONS TIC · Sep 2024 – Oct 2026
 
-Four years in a hybrid role between development and systems engineering: application development on an internal management platform in PHP/Laravel, alongside the design, deployment and maintenance of the infrastructure it runs on. That combination is deliberate — writing software for environments I also administer changes how I write it.
+Development on a production ERP/CRM, API integrations, a mobile app and a built-in AI agent, alongside client infrastructure and security audits.
 
-```yaml
-education:
-  - DAW    # Web Application Development
-  - ASIX   # Network Systems Administration
-  - SMX    # Microcomputer Systems & Networks
+<br>
 
-certifications:
-  - Acronis Backup / BDR Advanced
-  - Acronis EDR Tech Professional
-  - Acronis Email Security Professional
-  - Acronis Cyber Foundation Basic
+<img src="./assets/logos/forum-calafell.svg" alt="Fòrum Calafell" width="112">
 
-languages: [Català, Español, English]
-```
+**Systems Technician (training contract)**<br>
+Fòrum Calafell · Sep 2023 – Jun 2024
 
-<img src="./assets/divider.svg" width="100%" />
+Technical support and local networks for town council departments.
 
-<div align="center">
+## Technologies
 
-<sub><code>exit 0</code></sub>
+<!-- tecnologias:inicio (generado por tools/build.mjs: edita la lista ahí) -->
 
-</div>
+<p>
+<b>Languages</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/php-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/php-light.svg"><img src="./assets/chips/php-light.svg" alt="PHP" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/python-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/python-light.svg"><img src="./assets/chips/python-light.svg" alt="Python" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/javascript-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/javascript-light.svg"><img src="./assets/chips/javascript-light.svg" alt="JavaScript" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/typescript-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/typescript-light.svg"><img src="./assets/chips/typescript-light.svg" alt="TypeScript" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/csharp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/csharp-light.svg"><img src="./assets/chips/csharp-light.svg" alt="C#" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/powershell-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/powershell-light.svg"><img src="./assets/chips/powershell-light.svg" alt="PowerShell" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/bash-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/bash-light.svg"><img src="./assets/chips/bash-light.svg" alt="Bash" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/sql-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/sql-light.svg"><img src="./assets/chips/sql-light.svg" alt="SQL" height="30"></picture>
+</p>
+
+<p>
+<b>Backend</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/laravel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/laravel-light.svg"><img src="./assets/chips/laravel-light.svg" alt="Laravel" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/fastapi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/fastapi-light.svg"><img src="./assets/chips/fastapi-light.svg" alt="FastAPI" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/rest-apis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/rest-apis-light.svg"><img src="./assets/chips/rest-apis-light.svg" alt="REST APIs" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/mysql-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/mysql-light.svg"><img src="./assets/chips/mysql-light.svg" alt="MySQL" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/mongodb-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/mongodb-light.svg"><img src="./assets/chips/mongodb-light.svg" alt="MongoDB" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/sqlite-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/sqlite-light.svg"><img src="./assets/chips/sqlite-light.svg" alt="SQLite" height="30"></picture>
+</p>
+
+<p>
+<b>Frontend</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/react-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/react-light.svg"><img src="./assets/chips/react-light.svg" alt="React" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/next-js-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/next-js-light.svg"><img src="./assets/chips/next-js-light.svg" alt="Next.js" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/vue-js-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/vue-js-light.svg"><img src="./assets/chips/vue-js-light.svg" alt="Vue.js" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/astro-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/astro-light.svg"><img src="./assets/chips/astro-light.svg" alt="Astro" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/three-js-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/three-js-light.svg"><img src="./assets/chips/three-js-light.svg" alt="Three.js" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/tailwind-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/tailwind-light.svg"><img src="./assets/chips/tailwind-light.svg" alt="Tailwind" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/html5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/html5-light.svg"><img src="./assets/chips/html5-light.svg" alt="HTML5" height="30"></picture>
+</p>
+
+<p>
+<b>AI</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/claude-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/claude-code-light.svg"><img src="./assets/chips/claude-code-light.svg" alt="Claude Code" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/ai-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/ai-agents-light.svg"><img src="./assets/chips/ai-agents-light.svg" alt="AI agents" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/ai-integrations-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/ai-integrations-light.svg"><img src="./assets/chips/ai-integrations-light.svg" alt="AI integrations" height="30"></picture>
+</p>
+
+<p>
+<b>Infrastructure</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/linux-server-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/linux-server-light.svg"><img src="./assets/chips/linux-server-light.svg" alt="Linux Server" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/docker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/docker-light.svg"><img src="./assets/chips/docker-light.svg" alt="Docker" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/windows-server-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/windows-server-light.svg"><img src="./assets/chips/windows-server-light.svg" alt="Windows Server" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/microsoft-365-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/microsoft-365-light.svg"><img src="./assets/chips/microsoft-365-light.svg" alt="Microsoft 365" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/fortigate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/fortigate-light.svg"><img src="./assets/chips/fortigate-light.svg" alt="FortiGate" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/synology-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/synology-light.svg"><img src="./assets/chips/synology-light.svg" alt="Synology" height="30"></picture>
+</p>
+
+<p>
+<b>Practices</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/git-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/git-light.svg"><img src="./assets/chips/git-light.svg" alt="Git" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/scrum-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/scrum-light.svg"><img src="./assets/chips/scrum-light.svg" alt="Scrum" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/backup-dr-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/backup-dr-light.svg"><img src="./assets/chips/backup-dr-light.svg" alt="Backup &amp; DR" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/endpoint-security-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/endpoint-security-light.svg"><img src="./assets/chips/endpoint-security-light.svg" alt="Endpoint Security" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/web-security-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/chips/web-security-light.svg"><img src="./assets/chips/web-security-light.svg" alt="Web Security" height="30"></picture>
+</p>
+
+<!-- tecnologias:fin -->
+
+## Education
+
+<img src="./assets/logos/bernat-el-ferrer.svg" alt="Institut Bernat el Ferrer" width="256">
+
+- **DAW** · Web Application Development
+- **ASIX** · Network Systems Administration
+- **SMX** · Microcomputer Systems & Networks
+
+**Certifications:** Claude Code in Action (Anthropic) · Acronis Backup / BDR Advanced · Acronis EDR Tech Professional · Acronis Email Security Professional · Acronis Cyber Foundation Basic
+
+**Languages:** Català · Español · English

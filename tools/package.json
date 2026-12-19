@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "fontkit": "2.0.4",
+    "simple-icons": "9.21.0",
+    "wawoff2": "2.0.1"
+  }
+}
